@@ -5,7 +5,7 @@
 This is a learning project. **Only use it on machines you own or have written permission to test.** Scanning systems without permission may be illegal.
 
 ## About this project
-A Python tool that uses Nmap to scan a machine and uses an AI model to create a basic report going over what the scan found..
+A Python tool that uses Nmap to scan a machine and uses an AI model to create a basic report going over what the scan found.
 
 I built this tool as part of a beginner project and tested it on an isolated home lab (kali linux) against a vulnerable machine (Metasploitable 2)
 
